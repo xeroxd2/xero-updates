@@ -1,2 +1,2 @@
 VERSION=2.0.0
-MIN_ROLE=tester
+MIN_ROLE=user
